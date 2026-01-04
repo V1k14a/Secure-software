@@ -1,0 +1,14 @@
+C:\Users\Viktor\Desktop\Secure software exam\CraDependencySentinel\CraDependencySentinel\bin\Debug\net10.0\CraDependencySentinel.exe
+C:\Users\Viktor\Desktop\Secure software exam\CraDependencySentinel\CraDependencySentinel\bin\Debug\net10.0\CraDependencySentinel.deps.json
+C:\Users\Viktor\Desktop\Secure software exam\CraDependencySentinel\CraDependencySentinel\bin\Debug\net10.0\CraDependencySentinel.runtimeconfig.json
+C:\Users\Viktor\Desktop\Secure software exam\CraDependencySentinel\CraDependencySentinel\bin\Debug\net10.0\CraDependencySentinel.dll
+C:\Users\Viktor\Desktop\Secure software exam\CraDependencySentinel\CraDependencySentinel\bin\Debug\net10.0\CraDependencySentinel.pdb
+C:\Users\Viktor\Desktop\Secure software exam\CraDependencySentinel\CraDependencySentinel\obj\Debug\net10.0\CraDependencySentinel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Viktor\Desktop\Secure software exam\CraDependencySentinel\CraDependencySentinel\obj\Debug\net10.0\CraDependencySentinel.AssemblyInfoInputs.cache
+C:\Users\Viktor\Desktop\Secure software exam\CraDependencySentinel\CraDependencySentinel\obj\Debug\net10.0\CraDependencySentinel.AssemblyInfo.cs
+C:\Users\Viktor\Desktop\Secure software exam\CraDependencySentinel\CraDependencySentinel\obj\Debug\net10.0\CraDependencySentinel.csproj.CoreCompileInputs.cache
+C:\Users\Viktor\Desktop\Secure software exam\CraDependencySentinel\CraDependencySentinel\obj\Debug\net10.0\CraDependencySentinel.dll
+C:\Users\Viktor\Desktop\Secure software exam\CraDependencySentinel\CraDependencySentinel\obj\Debug\net10.0\refint\CraDependencySentinel.dll
+C:\Users\Viktor\Desktop\Secure software exam\CraDependencySentinel\CraDependencySentinel\obj\Debug\net10.0\CraDependencySentinel.pdb
+C:\Users\Viktor\Desktop\Secure software exam\CraDependencySentinel\CraDependencySentinel\obj\Debug\net10.0\CraDependencySentinel.genruntimeconfig.cache
+C:\Users\Viktor\Desktop\Secure software exam\CraDependencySentinel\CraDependencySentinel\obj\Debug\net10.0\ref\CraDependencySentinel.dll
